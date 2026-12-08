@@ -1,16 +1,15 @@
-## Hi there 👋
+## Alan Buendía
 
-<!--
-**Bufonlol/Bufonlol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador full stack en Orizaba, Veracruz. Construyo aplicaciones web y automatizaciones, de la interfaz a la operación.
 
-Here are some ideas to get you started:
+**Stack:** React · Next.js · TypeScript · Tailwind · Node.js · Supabase/PostgreSQL · Vercel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**También:** Three.js / React Three Fiber · GSAP · n8n · WhatsApp Cloud API · OpenAI
+
+Me interesa el punto donde la ingeniería frontend se cruza con el diseño: interfaces que además de funcionar, se sienten bien hechas.
+
+Portafolio: https://alanbuendia.dev
+
+Contacto: alan.buendia.dev@gmail.com
+
+Disponible para oportunidades remotas.
